@@ -148,8 +148,8 @@ export function adjustLayoutByDelta({
 
         const prevSize = initialLayout[index];
 
-        const { collapsible, collapsedSize, minSize } = panelConstraints;
-        if (collapsible && compareLayoutNumbers(prevSize, minSize) < 0) {
+        const { collapsible, collapsedSize, preventDragExpand, minSize } = panelConstraints;
+        if (collapsible && !preventDragExpand && compareLayoutNumbers(prevSize, minSize) < 0) {
           // DEBUG.push(`  -> collapsible ${delta < 0 ? "2nd" : "1st"} panel`);
           if (delta > 0) {
             const gapSize = minSize - collapsedSize;

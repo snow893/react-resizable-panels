@@ -17,6 +17,7 @@ export function calculatePanelConstraints(group: RegisteredGroup) {
       collapsible: current.panelConstraints.collapsible === true,
       defaultSize: undefined,
       disabled: current.panelConstraints.disabled,
+      preventDragExpand: current.panelConstraints.preventDragExpand === true,
       minSize: 0,
       maxSize: 100,
       panelId: current.id
@@ -76,6 +77,7 @@ export function calculatePanelConstraints(group: RegisteredGroup) {
       collapsible: panelConstraints.collapsible === true,
       defaultSize,
       disabled: panelConstraints.disabled,
+      preventDragExpand: panelConstraints.preventDragExpand === true,
       minSize,
       maxSize,
       panelId: panel.id

@@ -18,6 +18,7 @@ export type PanelConstraints = {
   collapsible: boolean;
   defaultSize: number | undefined;
   disabled: boolean | undefined;
+  preventDragExpand: boolean;
   groupResizeBehavior?: GroupResizeBehavior | undefined;
   maxSize: number;
   minSize: number;
@@ -130,6 +131,12 @@ export type PanelProps = BasePanelAttributes & {
   disabled?: boolean | undefined;
 
   /**
+   * When true, dragging a resize handle will not expand a collapsed panel.
+   * Defaults to false.
+   */
+  preventDragExpand?: boolean | undefined;
+
+  /**
    * Ref attached to the root `HTMLDivElement`.
    */
   elementRef?: Ref<HTMLDivElement | null> | undefined;
@@ -228,6 +235,7 @@ export type PanelConstraintProps = Pick<
   | "collapsible"
   | "defaultSize"
   | "disabled"
+  | "preventDragExpand"
   | "groupResizeBehavior"
   | "maxSize"
   | "minSize"

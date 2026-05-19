@@ -12,6 +12,7 @@ function c(partials: Partial<PanelConstraints>[]) {
       collapsible: false,
       defaultSize: undefined,
       disabled: undefined,
+      preventDragExpand: false,
       maxSize: 100,
       minSize: 0,
       ...current,

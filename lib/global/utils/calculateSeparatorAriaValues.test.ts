@@ -7,6 +7,7 @@ const DEFAULT_PANEL_CONSTRAINTS = {
   collapsible: false,
   defaultSize: undefined,
   disabled: undefined,
+  preventDragExpand: false,
   minSize: 0,
   maxSize: 100
 };
